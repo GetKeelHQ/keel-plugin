@@ -1,0 +1,25 @@
+{
+  "name": "keel-hq",
+  "version": "0.1.0",
+  "description": "Work with your Keel HQ workspace from your AI assistant.",
+  "author": {
+    "name": "Lindahl LLC d/b/a Lindahl Studios",
+    "url": "https://keelhq.io"
+  },
+  "homepage": "https://keelhq.io",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Keel HQ",
+    "shortDescription": "Inventory, cash and reports for your brand",
+    "longDescription": "Ask Claude about your Keel HQ workspace: what to reorder, how long your cash lasts, how last month went, and which products sold what. Skills guide each job and every change waits for your yes.",
+    "developerName": "Lindahl Studios",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://keelhq.io",
+    "privacyPolicyURL": "https://keelhq.io/privacy",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

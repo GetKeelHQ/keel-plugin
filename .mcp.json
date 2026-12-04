@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keel-hq": {
+      "type": "http",
+      "url": "https://app.keelhq.io/api/mcp"
+    }
+  }
+}
