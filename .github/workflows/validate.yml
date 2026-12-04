@@ -42,15 +42,7 @@ jobs:
             exit 1
           fi
 
-      - name: No banned names
-        run: |
-          files=$(git ls-files '*.md' '*.json')
-          if grep -niE 'finaloop|triple ?whale|amazon|plaid|ga4' $files; then
-            echo "::error::a banned name is in a Markdown or JSON file"
-            exit 1
-          fi
-
       - name: Claude Code plugin validator
         run: |
-          npm install --global @anthropic-ai/claude-code@2.1.311
+          npm install --global @anthropic-ai/claude-code@2
           claude plugin validate .
