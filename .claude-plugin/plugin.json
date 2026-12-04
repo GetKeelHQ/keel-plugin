@@ -1,0 +1,14 @@
+{
+  "name": "keel-hq",
+  "displayName": "Keel HQ",
+  "version": "0.1.0",
+  "description": "Ask Claude about your Keel HQ workspace: what to reorder, how long your cash lasts, how last month went, and which products sold what. Skills guide each job and every change waits for your yes.",
+  "author": {
+    "name": "Lindahl LLC d/b/a Lindahl Studios",
+    "url": "https://keelhq.io"
+  },
+  "homepage": "https://keelhq.io",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://keelhq.io/privacy",
+  "icon": "./assets/icon.png"
+}
