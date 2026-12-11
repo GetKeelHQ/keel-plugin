@@ -14,10 +14,10 @@ Make one read call first: `get_reorder_settings`. If the tool is missing or the 
 ## 2. Read
 
 1. `get_reorder_settings` for the workspace's global reorder threshold and safety days.
-2. `list_inventory_products` with `needs_restock: true`, sorted by `days_of_cover` ascending. Each row carries `restock` (`now` or `soon`), `reorder_threshold`, `stockout_date`, `on_order_units` and `lead_days`. A null `restock` with a `restock_reason` of `no_lead_time` or `on_order` is not an error: say why it was not flagged.
-3. `list_purchase_orders` with `status` placed, then shipped, to see what is already on the way and its expected arrival. Only placed and shipped orders count as stock on order.
+2. `list_inventory_products` with `needs_restock: true`, sorted by `days_of_cover` ascending. While `truncated` is true, call again with `cursor` set to the previous page's `next_cursor` before you name the short list; a cut page is not the whole list. Each row carries `restock` (`now` or `soon`), `reorder_threshold`, `stockout_date`, `on_order_units` and `lead_days`. A null `restock` with a `restock_reason` of `no_lead_time` or `on_order` is not an error: say why it was not flagged.
+3. `list_purchase_orders` with `status` placed, then shipped, to see what is already on the way and its expected arrival. Follow `next_cursor` while the page is cut, so no order on the way is missed. Only placed and shipped orders count as stock on order.
 4. `get_supplier_performance` for each supplier of a flagged product, for quoted against actual lead time and days late.
-5. For any product the operator asks about by name or SKU, `get_inventory_product` with its SKU for stock by storefront, velocity and cover.
+5. For any product the operator asks about by name or SKU, `get_inventory_product` with its SKU for stock by storefront, velocity and cover. It leaves out `image_url`, `tags` and `weekly_sales` unless `fields` asks for them; you do not need them here. For a recent trend, ask for `weekly_units` in `fields`.
 6. `get_data_quality` once, if a flagged product looks odd (negative stock, a SKU mismatch, no cost). Say what to fix in Keel before trusting the number.
 
 ## 3. Report
