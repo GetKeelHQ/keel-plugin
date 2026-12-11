@@ -10,5 +10,19 @@
   "homepage": "https://keelhq.io",
   "license": "MIT",
   "privacyPolicyUrl": "https://keelhq.io/privacy",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "repository": "https://github.com/GetKeelHQ/keel-plugin",
+  "supportUrl": "https://keelhq.io/support",
+  "documentationUrl": "https://docs.keelhq.io",
+  "termsOfServiceUrl": "https://keelhq.io/terms",
+  "keywords": [
+    "ecommerce",
+    "inventory",
+    "reorder",
+    "cash flow",
+    "purchase orders",
+    "shopify",
+    "profit",
+    "operations"
+  ]
 }
