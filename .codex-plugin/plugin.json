@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Work with your Keel HQ workspace from your AI assistant.",
   "author": {
-    "name": "Lindahl LLC d/b/a Lindahl Studios",
+    "name": "Lindahl Studios",
     "url": "https://keelhq.io"
   },
   "homepage": "https://keelhq.io",
@@ -19,7 +19,7 @@
     "capabilities": ["Read", "Write"],
     "websiteURL": "https://keelhq.io",
     "privacyPolicyURL": "https://keelhq.io/privacy",
-    "logo": "./assets/icon.png",
-    "composerIcon": "./assets/icon.png"
+    "logo": "./.claude-plugin/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png"
   }
 }
