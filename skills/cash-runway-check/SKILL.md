@@ -15,8 +15,8 @@ Make one read call first: `get_cash_forecast`. If the tool is missing or the cal
 
 1. `get_cash_forecast` gives each week's inflows, outflows, `net_cash_flow`, `ending_cash` and `below_minimum`, plus `minimum_cash`, `opening_cash`, `first_week_below_minimum` and `lowest_week`. Read `forecast_refresh` first. If its `state` is not fresh, say the forecast may be out of date, whatever the synced sources say.
 2. `get_cash_dashboard` for balances, runway, upcoming bills, debts and cash alerts. `total_cash`, opening cash and runway use the available balance, not the raw balance, because a restricted amount is held back. `shopify_payments_balance` is display only and is already in the forecast as recent sales, so never add it to cash.
-3. `list_purchase_orders` when a large supplier payment drives a tight week, to name the order and its payment dates.
-4. `list_bills` and `list_debts` when the operator asks what is due.
+3. `list_purchase_orders` when a large supplier payment drives a tight week, to name the order and its payment dates. Follow `next_cursor` if the page is cut.
+4. `list_bills` and `list_debts` when the operator asks what is due. Both are paged: while `truncated` is true, call again with `cursor` set to `next_cursor` before saying a bill or debt is not there.
 5. `get_insights` with `module: "cash"` for what Keel thinks needs attention. If `withheld` has entries, say which checks did not run and why. Never call the business all clear on an empty list alone.
 
 ## 3. Report

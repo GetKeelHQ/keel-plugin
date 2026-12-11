@@ -19,8 +19,8 @@ From what the operator shared, read the supplier name, invoice number, invoice d
 
 ## 3. Match before you create
 
-1. `list_suppliers` with `search` for the supplier. If there is no match, offer `add_supplier`, and do nothing until the operator agrees.
-2. `list_purchase_orders` for that supplier, newest first. Look for an order with the same PO number, or the same lines and total. Also look at each order's `invoices`: an invoice with the same number is already entered.
+1. `list_suppliers` with `search` for the supplier (follow `next_cursor` while `truncated`). If there is no match, offer `add_supplier`, and do nothing until the operator agrees.
+2. `list_purchase_orders` for that supplier, newest first. Follow `next_cursor` while the page is cut, and do not conclude there is no match, or create an order, before you have read to the end. Look for an order with the same PO number, or the same lines and total. Also look at each order's `invoices`: an invoice with the same number is already entered.
 3. `find_external_references` when the invoice has an id from another system, so a bill that is already linked is not entered twice.
 
 Report what you found: a matching order, a matching invoice, or nothing. If the invoice is already on an order, stop and say so.
