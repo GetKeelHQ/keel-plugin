@@ -3,12 +3,12 @@
   "version": "0.1.0",
   "description": "Ask Claude about your Keel HQ workspace: what to reorder, how long your cash lasts, how last month went, and which products sold what. Skills guide each job and every change waits for your yes.",
   "author": {
-    "name": "Lindahl LLC d/b/a Lindahl Studios"
+    "name": "Lindahl Studios"
   },
   "homepage": "https://keelhq.io",
   "repository": "https://github.com/GetKeelHQ/keel-plugin",
   "license": "MIT",
-  "logo": "assets/icon.png",
+  "logo": ".claude-plugin/icon.png",
   "mcpServers": {
     "keel-hq": {
       "url": "https://app.keelhq.io/api/mcp"
