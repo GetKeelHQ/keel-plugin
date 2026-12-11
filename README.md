@@ -49,4 +49,10 @@ Add this repository as a plugin in Cursor. The manifest is `.cursor-plugin/plugi
 
 ## Privacy and support
 
-Keel HQ's privacy policy is at https://keelhq.io/privacy. Support: https://keelhq.io/support. Website: https://keelhq.io. Licensed under the MIT license, see `LICENSE`.
+- Privacy policy: https://keelhq.io/privacy
+- Support: https://keelhq.io/support
+- Terms of service: https://keelhq.io/terms
+- Documentation: https://docs.keelhq.io
+- Website: https://keelhq.io
+
+Licensed under the MIT license, see `LICENSE`.
